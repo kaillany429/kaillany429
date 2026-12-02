@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--kaillanys
-**kaillany429/kaillany429** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá eu sou a Kaillany
 
-Here are some ideas to get you started:
+**Descrição:** Este projeto foi desenvolvido como atividade de programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Como rodar
+
+**Requisitos:**
+- XAMPP
+- PHP
+
+## Conteúdos aprendidos
+
+- [x] Aula 12
+- [ ] Aula 13
+
+## Código utilizado
+
+```php
+<?php
+
+$nome = "Pão dos Pobres";
+
+echo $nome;
+
+?>
+```
+
+## Resultado
+
+![Resultado do projeto](tela.png)
